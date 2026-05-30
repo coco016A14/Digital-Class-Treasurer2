@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Palette -->
+    <color name="primary_blue">#0D5ACF</color>
+    <color name="primary_blue_alpha">#1A0D5ACF</color>
+    <color name="background_light">#F5F5F7</color>
+    <color name="bg_main">#F3F4F8</color>
+    <color name="input_bg">#EEF1F7</color>
+    <color name="text_dark">#1F2937</color>
+    <color name="status_green">#00875A</color>
+    <color name="status_green_success">#00A86B</color>
+    <color name="status_red">#D62828</color>
+    <color name="text_grey">#6B7280</color>
+    <color name="income_green">#00875A</color>
+    <color name="income_pastel">#E6F4EA</color>
+    <color name="expense_pastel">#FCE8E8</color>
+    <color name="blue_light_bg">#EDF3FF</color>
+    <color name="card_grey_light">#EEF2FF</color>
+    <color name="grey_divider">#E5E7EB</color>
+    <color name="chip_bg">#F1F2F6</color>
+    <color name="border_grey">#D9DCE3</color>
+
+    <!-- UI Element Colors -->
+    <color name="text_primary">#1A1C1E</color>
+    <color name="text_secondary">#74777F</color>
+    <color name="white">#FFFFFF</color>
+    <color name="grey_light">#F1F2F6</color>
+    <color name="table_header_bg">#F0F3FA</color>
+    <color name="dropdown_bg">#F1F2F6</color>
+    <color name="expense_red">#D62828</color>
+
+</resources>

@@ -1,0 +1,30 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.DigitalClassTreasurer" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Paksa font sistem dasar untuk menghindari bug assetStream di API 36 -->
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
+        <item name="android:typeface">sans</item>
+
+        <!-- Override semua kategori tipografi Material 3 ke style yang aman -->
+        <item name="textAppearanceHeadlineLarge">@style/TextAppearance.Safe</item>
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.Safe</item>
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.Safe</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Safe</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.Safe</item>
+        <item name="textAppearanceTitleSmall">@style/TextAppearance.Safe</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Safe</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Safe</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.Safe</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Safe</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.Safe</item>
+        <item name="textAppearanceLabelSmall">@style/TextAppearance.Safe</item>
+    </style>
+
+    <!-- Style tipografi cadangan yang menggunakan font dasar -->
+    <style name="TextAppearance.Safe" parent="android:TextAppearance.DeviceDefault">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
+        <item name="android:typeface">sans</item>
+    </style>
+</resources>

@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Digital Class Treasurer</string>
+    <string name="cd_add_transaction">Tambah Transaksi</string>
+    <string name="cd_notifications">Notifikasi</string>
+    <string name="cd_download_report">Unduh Laporan</string>
+    <string name="cd_print_report">Cetak Laporan</string>
+    <string name="cd_select_date">Pilih Tanggal</string>
+    <string name="cd_add_income">Tambah Pemasukan</string>
+    <string name="cd_add_expense">Tambah Pengeluaran</string>
+    <string name="cd_edit_profile">Edit Profil</string>
+    <string name="cd_change_password">Ganti Kata Sandi</string>
+    <string name="cd_notifications_settings">Pengaturan Notifikasi</string>
+    <string name="cd_select_month">Pilih bulan laporan</string>
+    <string name="cd_select_year">Pilih tahun laporan</string>
+    <string name="cd_add_student">Tambah Siswa</string>
+    <string name="cd_delete_student">Hapus Siswa</string>
+    <string name="cd_app_icon">Ikon Aplikasi</string>
+    <string name="cd_profile_avatar">Foto Profil</string>
+    <string name="cd_chevron_right">Lanjut</string>
+    <string name="cd_account_icon">Ikon Akun</string>
+    <string name="cd_security_icon">Ikon Keamanan</string>
+    <string name="cd_preference_icon">Ikon Preferensi</string>
+    <string name="cd_settings_icon">Ikon Pengaturan</string>
+</resources>
